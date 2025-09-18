@@ -1,5 +1,5 @@
-import {Project} from "./project.js";
-import { getAllProjects } from "./get-all-projects.js";
+import { Project } from "./project";
+import { getAllProjects } from "./get-all-projects";
 
 function createProject(name){
     const projects = getAllProjects();

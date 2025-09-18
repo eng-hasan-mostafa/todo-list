@@ -1,6 +1,6 @@
-import {Todo} from "./todo.js";
-import { getAllProjects } from "./get-all-projects.js";
-import { getAllTodos } from "./get-all-todos.js";
+import { Todo } from "./todo";
+import { getAllProjects } from "../project/get-all-projects";
+import { getAllTodos } from "./get-all-todos";
 
 
 function createTodo(title, description, dueDate, priority, status, project_id = null){

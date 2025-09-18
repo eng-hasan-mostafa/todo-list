@@ -1,4 +1,4 @@
-import { getAllTodos } from "./get-all-todos";
+import { getAllTodos } from "../todo/get-all-todos";
 const projects = [];
 
 function getAllProjects(){
