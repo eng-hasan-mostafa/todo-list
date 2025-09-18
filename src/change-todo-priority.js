@@ -1,5 +1,7 @@
+import { getTodo } from "./get-todo";
 
-function changeTodoPriority(todo, priority){
+function changeTodoPriority(id, priority){
+    const todo = getTodo(id);
     todo.priority = priority;
     return todo;
 }
