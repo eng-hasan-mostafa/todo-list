@@ -1,0 +1,14 @@
+/* general styles */
+
+img {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+}
+
+/* main layout */
+.container {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+}
