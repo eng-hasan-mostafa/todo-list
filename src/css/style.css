@@ -12,3 +12,82 @@ img {
     display: grid;
     grid-template-columns: 300px 1fr;
 }
+
+/* sidebar layout */
+.sidebar {
+    background-color: #f4f5f7;
+    display: grid;
+    grid-template-rows: 50px 1fr 2fr 50px;
+}
+
+.logo {
+    display: grid;
+    grid-template-columns: 50px 1fr ;
+    gap: 10px;
+}
+
+.logo img {
+    align-self: center;
+    justify-self: end;
+}
+
+.nav-list {
+    list-style-type: none;
+    padding-left: 30px;
+    margin-top: 30px;
+    display: grid;
+    gap: 10px;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: #000000;
+    display: grid;
+    grid-template-columns: 20px 1fr;
+    gap: 10px;
+    align-items: center;
+}
+
+.my-projects {
+    display: grid;
+    grid-template-rows: 30px 1fr;
+    gap: 10px;
+}
+
+.my-projects h3 {
+    margin-left: 15px;
+}
+
+.my-projects .content ul{
+    list-style-type: none;
+    padding-left: 30px;
+    display: grid;
+    gap: 10px;
+}
+
+.my-projects .content a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.my-projects .content span {
+    margin-right: 10px;
+}
+
+.option {
+    display: grid;
+    grid-template-columns: 20px 1fr;
+    gap: 10px;
+    align-items: center;
+}
+
+.options {
+    padding-left: 30px;
+}
+
+.options,
+.my-projects .content,
+.nav {
+    font-weight: bold;
+    font-size: 14px;
+}
