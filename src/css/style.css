@@ -65,9 +65,11 @@ img {
     gap: 10px;
 }
 
-.my-projects .content a {
-    color: #000000;
-    text-decoration: none;
+.project-btn {
+    border: none;
+    background-color: transparent;
+    padding: 5px 15px;
+    cursor: pointer;
 }
 
 .my-projects .content span {
