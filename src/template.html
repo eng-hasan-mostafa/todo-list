@@ -29,8 +29,10 @@
             </div>
             <div class="options">
                 <div class="option">
-                    <img src="./assets/images/profile-img.jpg" alt="">
-                    <p>Add project</p>
+                    <button class="add-project-btn">
+                        <img src="./assets/images/profile-img.jpg" alt="">
+                        Add project
+                    </button>
                 </div>
             </div>
         </div>
@@ -81,5 +83,18 @@
             </div>
         </div>
     </div>
+    <dialog class="add-project-dialog">
+        <button class="close-btn">X</button>
+        <h2>Add Project</h2>
+        <form>
+            <div class="form-control">
+                <label for="name">Name</label>
+                <input type="text" name="name" id="name">
+            </div>
+            <div class="form-control">
+                <button class="submit-btn">Add</button>
+            </div>
+        </form>
+    </dialog>
 </body>
 </html>

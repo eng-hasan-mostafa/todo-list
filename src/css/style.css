@@ -76,15 +76,11 @@ img {
     margin-right: 10px;
 }
 
-.option {
+.option button{
     display: grid;
     grid-template-columns: 20px 1fr;
     gap: 10px;
     align-items: center;
-}
-
-.options {
-    padding-left: 30px;
 }
 
 .options,
@@ -92,4 +88,69 @@ img {
 .nav {
     font-weight: bold;
     font-size: 14px;
+}
+
+/* Dialog layout */
+dialog {
+    border: none;
+    border-radius: 10px;
+    width: 400px;
+    margin: auto;
+}
+
+form {
+    display: grid;
+    gap: 5px;
+    padding: 10px;
+}
+
+.form-control {
+    display: grid;
+    gap: 5px;
+}
+
+input[type='text'] {
+    padding: 5px;
+    border: none;
+    border-radius: 10px;
+    background-color: #dadada;
+}
+
+dialog h2 {
+    justify-self: center;
+}
+
+dialog::backdrop {
+    background-color: #3a3a3a;
+    opacity: 0.5;
+}
+
+.submit-btn {
+    padding: 5px;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: #dadada;
+}
+
+.add-project-btn {
+    width: max-content;
+    padding: 10px 20px;
+    align-self: center;
+    border-radius: 10px;
+    background-color: transparent;
+}
+
+.close-btn {
+    background-color: transparent;
+    font-size: 20px;
+    justify-self: start;
+}
+
+.submit-btn,
+.add-project-btn,
+.close-btn {
+    border: none;
+    color: #000000;
+    font-weight: bold;
+    cursor: pointer;
 }
