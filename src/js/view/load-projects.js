@@ -3,6 +3,7 @@ import { getAllProjects } from "../project/get-all-projects";
 function loadProjects(){
     const projects = getAllProjects();
     const projectsList = document.querySelector('.projects-list');
+    projectsList.textContent = "";
     projects.forEach((project)=>{
         let projectContainer = document.createElement('li');
         projectContainer.classList.add('project');
