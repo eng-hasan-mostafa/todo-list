@@ -6,6 +6,7 @@ import { loadToday } from "./view/load-today";
 import { loadCompleted } from "./view/load-completed";
 import "./view/add-project";
 import "./view/add-todo";
+import { loadUpcoming } from "./view/load-upcoming";
 
 createProject('Main');
 
@@ -20,4 +21,9 @@ completedBtn.addEventListener('click', ()=>{
 const todayBtn = document.querySelector('.today-btn');
 todayBtn.addEventListener('click', ()=>{
     loadToday();
+});
+
+const upcomingBtn = document.querySelector('.upcoming-btn');
+upcomingBtn.addEventListener('click', ()=>{
+    loadUpcoming();
 });
