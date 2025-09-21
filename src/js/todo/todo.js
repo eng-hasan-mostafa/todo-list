@@ -4,8 +4,8 @@ class Todo{
     #title;
     #description;
     #dueDate;
-    #priority;
-    #status;
+    #priority; /*values: low, medium, high*/
+    #status;   /*values: todo, completed*/
     #project_id;
     constructor(title, description, dueDate, priority, status, project_id){
         this.#id = crypto.randomUUID();

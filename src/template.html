@@ -14,10 +14,30 @@
             </div>
             <div class="nav">
                 <ul class="nav-list">
-                    <li><a href="#"><img src="./assets/images/profile-img.jpg" alt="">Add task</a></li>
-                    <li><a href="#"><img src="./assets/images/profile-img.jpg" alt="">Today</a></li>
-                    <li><a href="#"><img src="./assets/images/profile-img.jpg" alt="">Upcoming</a></li>
-                    <li><a href="#"><img src="./assets/images/profile-img.jpg" alt="">Completed</a></li>
+                    <li>
+                        <button class="add-todo-btn">
+                            <img src="./assets/images/profile-img.jpg" alt="">
+                            Add Todo
+                        </button>
+                    </li>
+                    <li>
+                        <button class="today-btn">
+                            <img src="./assets/images/profile-img.jpg" alt="">
+                            Today
+                        </button>
+                    </li>
+                    <li>
+                        <button class="upcoming-btn">
+                            <img src="./assets/images/profile-img.jpg" alt="">
+                            Upcoming
+                        </button>
+                    </li>
+                    <li>
+                        <button class="completed-btn">
+                            <img src="./assets/images/profile-img.jpg" alt="">
+                            Completed
+                        </button>
+                    </li>
                 </ul>
             </div>
             <div class="my-projects">
@@ -90,6 +110,42 @@
             <div class="form-control">
                 <label for="name">Name</label>
                 <input type="text" name="name" id="name">
+            </div>
+            <div class="form-control">
+                <button class="submit-btn">Add</button>
+            </div>
+        </form>
+    </dialog>
+
+    <dialog class="add-todo-dialog">
+        <button class="close-btn">X</button>
+        <h2>Add Todo</h2>
+        <form>
+            <div class="form-control">
+                <label for="title">Title</label>
+                <input type="text" name="title" id="title">
+            </div>
+            <div class="form-control">
+                <label for="description">Description</label>
+                <textarea name="description" id="description"></textarea>
+            </div>
+            <div class="form-control">
+                <label for="dueDate">Due date</label>
+                <input type="date" name="dueDate" id="dueDate">
+            </div>
+            <div class="form-control">
+                <label for="priority">Priority</label>
+                <select name="priority" id="priority">
+                    <option value="high">High</option>
+                    <option value="medium" selected>medium</option>
+                    <option value="low">Low</option>
+                </select>
+            </div>
+            <div class="form-control">
+                <label for="project">Project</label>
+                <select name="project" id="project">
+                    <option value="id">Main</option>
+                </select>
             </div>
             <div class="form-control">
                 <button class="submit-btn">Add</button>
