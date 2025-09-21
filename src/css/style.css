@@ -158,3 +158,68 @@ dialog::backdrop {
     font-weight: bold;
     cursor: pointer;
 }
+
+/* main content layout */
+.main-content {
+    display: grid;
+    grid-template-rows: 60px 1fr;
+    padding: 50px;
+    gap: 40px;
+}
+
+.main-content header {
+    display: grid;
+    gap: 5px;
+}
+
+.main-content .todo-counter {
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    align-items: center;
+}
+
+.main-content h3 {
+    border-bottom: 1px solid #d1d0d0;
+    padding: 5px;
+}
+
+.main-content .content {
+    display: grid;
+    gap: 30px;
+    height: min-content;
+}
+
+.main-content .project {
+    display: grid;
+    grid-template-rows: 50px 1fr;
+    gap: 10px;
+}
+
+.main-content .project-todos {
+    display: grid;
+    gap: 10px;
+}
+
+.project-todos .todo {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+}
+
+.todo input {
+    width: max-content;
+    justify-self: center;
+    align-self: center;
+}
+
+.todo button {
+    display: grid;
+    grid-template-columns: 1fr 100px;
+    justify-items: left;
+    align-items: center;
+    border: none;
+    background-color: transparent;
+}
+
+.todo .todo-priority {
+    justify-self: center;
+}
