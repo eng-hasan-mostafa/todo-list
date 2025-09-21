@@ -7,7 +7,7 @@ function loadProjects(){
     
     sidebarProjectsList.textContent = "";
     projectsSelectList.textContent = "";
-    projects.forEach((project)=>{
+    projects.forEach((project, index)=>{
         let li = document.createElement('li');
         li.classList.add('project');
 
@@ -25,6 +25,7 @@ function loadProjects(){
         let option = document.createElement('option');
         option.value = project.id;
         option.textContent = project.name;
+        (index === 0 ? option.selected= true :'');
         projectsSelectList.appendChild(option);
     });
 }
