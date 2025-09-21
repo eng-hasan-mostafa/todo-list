@@ -1,13 +1,19 @@
 import { getProject } from "../project/get-project";
 import { changeTodoStatus } from "../todo/change-todo-status";
+import iconUrl from "../../assets/images/profile-img.jpg";
 
 function loadProject(id){
     const project = getProject(id);
-    const h2 = document.querySelector('.main-content h2');
+    const mainContainer = document.querySelector('.main-content');
+    mainContainer.textContent = '';
+    const header = document.createElement('header');
+    const h2 = document.createElement('h2');
     h2.textContent = project.name;
+    header.appendChild(h2);
+    mainContainer.appendChild(header);
 
-    const content = document.querySelector('.main-content .content');
-    content.textContent = '';
+    const content = document.createElement('div');
+    content.classList.add('content');
     let todosCount = 0;
     project.todos.forEach((todo)=>{
 
@@ -40,7 +46,22 @@ function loadProject(id){
         todoContainer.appendChild(btn);
         content.appendChild(todoContainer);
     });
-    document.querySelector('.todos-count').textContent  = todosCount;
+    mainContainer.appendChild(content);
+
+    const div = document.createElement('div');
+    div.classList.add('todo-counter');
+    const img = document.createElement('img');
+    img.src = iconUrl;
+    div.appendChild(img);
+
+    const p = document.createElement('p');
+    const span = document.createElement('span');
+    span.classList.add('.todos-count');
+    span.textContent  = todosCount;
+    p.appendChild(span);
+    p.textContent += ' todos';
+    div.appendChild(p);
+    header.appendChild(div);
 }
 
 export {loadProject};

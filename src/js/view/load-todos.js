@@ -1,9 +1,11 @@
 import { changeTodoStatus } from "../todo/change-todo-status";
+import iconUrl from "../../assets/images/profile-img.jpg";
 
 function loadTodos(todos){
 
-    const content = document.querySelector('.main-content .content');
-    content.textContent = '';
+    const mainContainer = document.querySelector('.main-content');
+    const content = document.createElement('div');
+    content.classList.add('content');
     let todosCount = 0;
     todos.forEach((item)=>{
         let project = document.createElement('div');
@@ -44,7 +46,24 @@ function loadTodos(todos){
         project.appendChild(todosList);
         content.appendChild(project);
     });
-    document.querySelector('.todos-count').textContent  = todosCount;
+    mainContainer.appendChild(content);
+
+    
+    const header = document.querySelector('.main-content header');
+    const div = document.createElement('div');
+    div.classList.add('todo-counter');
+    const img = document.createElement('img');
+    img.src = iconUrl;
+    div.appendChild(img);
+
+    const p = document.createElement('p');
+    const span = document.createElement('span');
+    span.classList.add('todos-count');
+    span.textContent = todosCount;
+    p.appendChild(span);
+    p.textContent += ' todos';
+    div.appendChild(p);
+    header.appendChild(div);
 }
 
 export {loadTodos};
