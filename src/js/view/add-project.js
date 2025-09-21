@@ -1,5 +1,5 @@
+import { refresh } from "../helper/refresh";
 import { createProject } from "../project/create-project";
-import { loadProjects } from "./load-projects";
 
 const dialog = document.querySelector('.add-project-dialog');
 const showBtn = document.querySelector('.add-project-btn');
@@ -18,5 +18,5 @@ addBtn.addEventListener('click', (e)=>{
     const nameInput = document.querySelector("input[name='name']");
     createProject(nameInput.value);
     dialog.close();
-    loadProjects();
+    refresh();
 });

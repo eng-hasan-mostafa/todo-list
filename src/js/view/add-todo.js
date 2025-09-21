@@ -1,3 +1,4 @@
+import { refresh } from "../helper/refresh";
 import { createTodo } from "../todo/create-todo";
 
 const dialog = document.querySelector('.add-todo-dialog');
@@ -22,4 +23,5 @@ addBtn.addEventListener('click', (e)=>{
     createTodo(titleInput.value, descriptionInput.value, dueDateInput.value,
                priorityInput.value, projectInput.value);
     dialog.close();
+    refresh();
 });
