@@ -1,4 +1,5 @@
 import { getTodayTodos } from "../todo/get-today-todos";
+import { changeTodoStatus } from "../todo/change-todo-status";
 
 function loadToday(){
     const h2 = document.querySelector('.main-content h2');
@@ -24,7 +25,13 @@ function loadToday(){
             todoContainer.classList.add('todo');
             let checkbox = document.createElement('input');
             checkbox.type = 'checkbox';
-            checkbox.dataset.todoId = todo.id;
+            checkbox.addEventListener('click', ()=>{
+                if(checkbox.checked) {
+                    changeTodoStatus(todo.id, 'completed');
+                }else{
+                    changeTodoStatus(todo.id, 'todo');
+                }
+            });
             todoContainer.appendChild(checkbox);
 
             let btn = document.createElement('button');
