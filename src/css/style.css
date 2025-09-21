@@ -218,6 +218,11 @@ dialog::backdrop {
     align-items: center;
     border: none;
     background-color: transparent;
+    cursor: pointer;
+}
+
+.todo button:hover {
+    background-color: #dadada;
 }
 
 .todo .todo-priority {
