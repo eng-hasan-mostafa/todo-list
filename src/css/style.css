@@ -200,7 +200,7 @@ dialog::backdrop {
     gap: 10px;
 }
 
-.project-todos .todo {
+.content .todo {
     display: grid;
     grid-template-columns: 50px 1fr;
 }

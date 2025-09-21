@@ -1,4 +1,5 @@
 import { getAllProjects } from "../project/get-all-projects";
+import { loadProject } from "./load-project";
 
 function loadProjects(){
     const projects = getAllProjects();
@@ -19,6 +20,9 @@ function loadProjects(){
         span.textContent = '#';
         projectBtn.appendChild(span);
         projectBtn.textContent += ' ' + project.name;
+        projectBtn.addEventListener('click', ()=>{
+            loadProject(project.id);
+        });
         li.appendChild(projectBtn);
         sidebarProjectsList.appendChild(li);
 
