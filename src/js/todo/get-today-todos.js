@@ -12,7 +12,7 @@ function getTodayTodos() {
         let hasTodoToday = false;
 
         project.todos.forEach((todo)=>{
-            if(todo.dueDate === todayDate) {
+            if(todo.dueDate === todayDate && todo.status === 'todo') {
                 item.todos.push(todo);
                 hasTodoToday = true;
             }
