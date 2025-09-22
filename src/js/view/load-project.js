@@ -70,7 +70,7 @@ function loadProject(id){
 
     const deleteBtn = document.createElement('button');
     deleteBtn.classList.add('delete-project-btn');
-    deleteBtn.textContent = 'Delete project';
+    deleteBtn.textContent = 'Delete';
     deleteBtn.addEventListener('click', ()=>{
         deleteProject(project.id);
         refresh();

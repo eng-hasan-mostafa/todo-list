@@ -3,6 +3,7 @@ import { getProject } from "../project/get-project";
 import { deleteTodo } from "../todo/delete-todo"; 
 import iconUrl from "../../assets/images/checkbox-marked-circle-auto-outline.svg";
 import { refresh } from "../helper/refresh";
+import { editTodo } from "./edit-todo";
 
 function loadTodo(id){
     const todo = getTodo(id);
@@ -72,14 +73,30 @@ function loadTodo(id){
     ul.appendChild(li);
     
     li = document.createElement('li');
-    const btn = document.createElement('button');
-    btn.classList.add('delete-todo-btn');
-    btn.textContent = 'Delete todo'
-    btn.addEventListener('click',()=>{
+    const deleteBtn = document.createElement('button');
+    deleteBtn.classList.add('delete-todo-btn');
+    deleteBtn.textContent = 'Delete'
+    deleteBtn.addEventListener('click',()=>{
         deleteTodo(todo.id);
         refresh();
     });
-    li.appendChild(btn);
+    li.appendChild(deleteBtn);
+
+    const editBtn = document.createElement('button');
+    editBtn.classList.add('edit-todo-btn');
+    editBtn.textContent = 'Edit'
+    editBtn.addEventListener('click',()=>{
+        const dialog = document.querySelector('.edit-todo-dialog');
+        const priorityOptions = document.querySelectorAll('.edit-todo-dialog option');
+        priorityOptions.forEach((option)=>{
+            if(option.value === todo.priority){
+                option.selected = true;
+            }
+        })
+        dialog.showModal();
+        editTodo(todo.id);
+    });
+    li.appendChild(editBtn);
     ul.appendChild(li);
 
     todoContent.appendChild(ul);

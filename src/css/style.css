@@ -275,19 +275,35 @@ dialog::backdrop {
     align-items: center;
 }
 
+.todo-content ul li:last-child{
+    grid-auto-flow: column;
+    gap: 10px;
+}
+
 span.info {
     font-weight: bold;
     font-size: 14px;
 }
 
 .delete-todo-btn,
-.delete-project-btn {
+.delete-project-btn,
+.edit-todo-btn {
     border: none;
     border-radius: 10px;
-    padding: 10px;
+    padding: 5px 10px;
     cursor: pointer;
     background-color: #c50404;
     color: #ffffff; 
+}
+
+.delete-todo-btn{
+    justify-self: end;
+}
+
+.edit-todo-btn {
+    background-color: #1487bd;
+    padding: 5px 20px;
+    justify-self: start;
 }
 
 /* project page layout */
