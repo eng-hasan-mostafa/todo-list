@@ -1,7 +1,7 @@
 import { getTodo } from "../todo/get-todo";
 import { getProject } from "../project/get-project";
 import { deleteTodo } from "../todo/delete-todo"; 
-import iconUrl from "../../assets/images/profile-img.jpg";
+import iconUrl from "../../assets/images/checkbox-marked-circle-auto-outline.svg";
 import { refresh } from "../helper/refresh";
 
 function loadTodo(id){

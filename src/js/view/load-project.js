@@ -1,6 +1,6 @@
 import { getProject } from "../project/get-project";
 import { changeTodoStatus } from "../todo/change-todo-status";
-import iconUrl from "../../assets/images/profile-img.jpg";
+import iconUrl from "../../assets/images/checkbox-marked-circle-auto-outline.svg";
 import { loadTodo } from "./load-todo";
 
 function loadProject(id){

@@ -24,11 +24,14 @@ img {
     display: grid;
     grid-template-columns: 50px 1fr ;
     gap: 10px;
+    align-items: center;
 }
 
 .logo img {
     align-self: center;
     justify-self: end;
+    width: 40px;
+    height: 40px;
 }
 
 .nav-list {
@@ -39,6 +42,11 @@ img {
     gap: 10px;
 }
 
+.nav-list img {
+    width: 20px;
+    height: 20px;
+}
+
 .nav-list button {
     border: none;
     background-color: transparent;
@@ -46,7 +54,7 @@ img {
     cursor: pointer;
     display: grid;
     grid-template-columns: 20px 1fr;
-    gap: 10px;
+    gap: 5px;
     align-items: center;
 }
 
@@ -83,6 +91,11 @@ img {
     grid-template-columns: 20px 1fr;
     gap: 10px;
     align-items: center;
+}
+
+.option img {
+    width: 25px;
+    height: 25px;
 }
 
 .options,
@@ -222,7 +235,7 @@ dialog::backdrop {
 }
 
 .todo button:hover {
-    background-color: #dadada;
+    background-color: #1487bd56;
 }
 
 .todo .todo-priority {
@@ -233,12 +246,18 @@ dialog::backdrop {
 .todo { 
     padding: 10px;
 }
+
 .todo-title {
     display: grid;
-    grid-template-columns: 20px 1fr;
+    grid-template-columns: 30px 1fr;
     align-items: center;
     gap:10px;
     margin-bottom: 5px;
+}
+
+.todo-title img {
+    width: 30px;
+    height: 30px;
 }
 
 .todo-content ul {
