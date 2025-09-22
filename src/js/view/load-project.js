@@ -1,6 +1,7 @@
 import { getProject } from "../project/get-project";
 import { changeTodoStatus } from "../todo/change-todo-status";
 import iconUrl from "../../assets/images/profile-img.jpg";
+import { loadTodo } from "./load-todo";
 
 function loadProject(id){
     const project = getProject(id);
@@ -42,7 +43,9 @@ function loadProject(id){
         todoPriority.textContent = todo.priority;
         btn.appendChild(todoTitle);
         btn.appendChild(todoPriority);
-
+        btn.addEventListener('click', ()=>{
+            loadTodo(todo.id);
+        });
         todoContainer.appendChild(btn);
         content.appendChild(todoContainer);
     });

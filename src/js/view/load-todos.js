@@ -1,5 +1,6 @@
 import { changeTodoStatus } from "../todo/change-todo-status";
 import iconUrl from "../../assets/images/profile-img.jpg";
+import { loadTodo } from "./load-todo";
 
 function loadTodos(todos){
 
@@ -39,7 +40,9 @@ function loadTodos(todos){
             todoPriority.textContent = todo.priority;
             btn.appendChild(todoTitle);
             btn.appendChild(todoPriority);
-
+            btn.addEventListener('click', ()=>{
+                loadTodo(todo.id);
+            });
             todoContainer.appendChild(btn);
             todosList.appendChild(todoContainer);
         });
