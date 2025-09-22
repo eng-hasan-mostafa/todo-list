@@ -216,6 +216,7 @@ dialog::backdrop {
 .content .todo {
     display: grid;
     grid-template-columns: 50px 1fr;
+    border-bottom: 1px solid #3a3a3a;
 }
 
 .todo input {
@@ -279,12 +280,19 @@ span.info {
     font-size: 14px;
 }
 
-.delete-todo-btn {
+.delete-todo-btn,
+.delete-project-btn {
     border: none;
     border-radius: 10px;
     padding: 10px;
     cursor: pointer;
     background-color: #c50404;
     color: #ffffff; 
+}
 
+/* project page layout */
+.delete-project-btn {
+    width: max-content;
+    align-self: center;
+    justify-self: end;
 }

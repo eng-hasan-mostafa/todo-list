@@ -64,7 +64,7 @@ function loadTodo(id){
     li = document.createElement('li');
     infoSpan = document.createElement('span');
     infoSpan.classList.add('info');
-    infoSpan.textContent = 'Project';
+    infoSpan.textContent = 'Status';
     span = document.createElement('span');
     span.textContent = todo.status;
     li.appendChild(infoSpan);

@@ -2,6 +2,8 @@ import { getProject } from "../project/get-project";
 import { changeTodoStatus } from "../todo/change-todo-status";
 import iconUrl from "../../assets/images/checkbox-marked-circle-auto-outline.svg";
 import { loadTodo } from "./load-todo";
+import { deleteProject } from "../project/delete-project";
+import { refresh } from "../helper/refresh";
 
 function loadProject(id){
     const project = getProject(id);
@@ -65,6 +67,15 @@ function loadProject(id){
     p.textContent += ' todos';
     div.appendChild(p);
     header.appendChild(div);
+
+    const deleteBtn = document.createElement('button');
+    deleteBtn.classList.add('delete-project-btn');
+    deleteBtn.textContent = 'Delete project';
+    deleteBtn.addEventListener('click', ()=>{
+        deleteProject(project.id);
+        refresh();
+    });
+    header.appendChild(deleteBtn);
 }
 
 export {loadProject};
