@@ -1,6 +1,7 @@
 import "../view/add-project";
 import "../view/add-todo";
-import { createProject } from "../project/create-project";
+import { getAllProjects } from "../project/get-all-projects";
+import { createProject } from "../project/create-project"
 import { loadProjects } from "../view/load-projects";
 import { loadToday } from "../view/load-today";
 import { loadCompleted } from "../view/load-completed";
@@ -21,6 +22,9 @@ upcomingBtn.addEventListener('click', ()=>{
     loadUpcoming();
 });
 
-createProject('Main'); //default project
+const projects = getAllProjects();
+if(projects.length === 0){
+    createProject('Main'); //default project
+}
 loadProjects();
 loadToday();

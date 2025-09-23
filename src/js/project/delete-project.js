@@ -1,3 +1,4 @@
+import { saveData } from "../helper/save-data";
 import { deleteTodo } from "../todo/delete-todo";
 import { getAllProjects } from "./get-all-projects";
 import { getProject } from "./get-project";
@@ -14,6 +15,8 @@ function deleteProject(id){
         }
     });
     
+    //save to storage
+    saveData('projects', projects);
     return null;
 }
 

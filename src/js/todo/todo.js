@@ -61,8 +61,29 @@ class Todo{
         return this.#id;
     }
 
+    set id(id){
+        this.#id = id;
+    }
+
     get projectId(){
         return this.#project_id;
+    }
+
+    set projectId(projectId){
+        this.#project_id = projectId;
+    }
+
+
+    toJSON(){
+        return {
+            'id': this.id,
+            'title': this.title,
+            'description': this.description,
+            'dueDate': this.dueDate,
+            'priority': this.priority,
+            'status': this.status,
+            'projectId': this.projectId,
+        };
     }
 
 }

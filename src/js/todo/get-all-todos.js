@@ -1,6 +1,6 @@
+import { getTodosData } from "../helper/get-todos-data";
 
-const todos = [];
-
+const todos = getTodosData();
 function getAllTodos(){
     return todos;
 }

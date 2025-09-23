@@ -1,6 +1,7 @@
+import { getProjectsData } from "../helper/get-projects-data";
 import { getAllTodos } from "../todo/get-all-todos";
-const projects = [];
 
+const projects = getProjectsData();
 function getAllProjects(){
     const todos = getAllTodos();
     projects.forEach((project)=>{

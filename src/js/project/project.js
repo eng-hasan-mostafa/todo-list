@@ -18,6 +18,17 @@
     get id(){
         return this.#id;
     }
+
+    set id(id){
+        this.#id = id;
+    }
+
+    toJSON(){
+        return {
+            'id': this.id,
+            'name': this.name,
+        };
+    }
  }
 
  export {Project};
