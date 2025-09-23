@@ -1,7 +1,7 @@
+import { isFuture } from "date-fns";
 import {getAllProjects} from "../project/get-all-projects";
 
 function getUpcomingTodos() {
-    const todayDate = new Date();
     const projects = getAllProjects();
     const projectsWithUpcomingTodos = [];
 
@@ -12,7 +12,7 @@ function getUpcomingTodos() {
         let hasUpcomingTodo = false;
 
         project.todos.forEach((todo)=>{
-            if(new Date(todo.dueDate) > todayDate && todo.status === 'todo') {
+            if(isFuture(todo.dueDate) && todo.status === 'todo') {
                 item.todos.push(todo);
                 hasUpcomingTodo = true;
             }

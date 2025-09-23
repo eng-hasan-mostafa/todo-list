@@ -4,6 +4,7 @@ import { deleteTodo } from "../todo/delete-todo";
 import iconUrl from "../../assets/images/checkbox-marked-circle-auto-outline.svg";
 import { refresh } from "../helper/refresh";
 import { editTodo } from "./edit-todo";
+import { format } from "date-fns";
 
 function loadTodo(id){
     const todo = getTodo(id);
@@ -37,7 +38,7 @@ function loadTodo(id){
     infoSpan.classList.add('info');
     infoSpan.textContent = 'Due date';
     let span = document.createElement('span');
-    span.textContent = todo.dueDate;
+    span.textContent = format(todo.dueDate, 'dd/MM/yyyy');
     li.appendChild(infoSpan);
     li.appendChild(span);
     ul.appendChild(li);
