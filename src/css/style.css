@@ -312,3 +312,21 @@ span.info {
     align-self: center;
     justify-self: end;
 }
+
+/* responsiveness */
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+    grid-template-rows: min-content 1fr;
+    justify-content: center;
+  }
+
+  .todo button {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    justify-items: center;
+    grid-template-rows: 50px 1fr max-content max-content;
+  }
+}
